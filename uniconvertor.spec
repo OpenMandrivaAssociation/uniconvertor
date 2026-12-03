@@ -3,11 +3,11 @@
 
 Name:           uniconvertor
 Version:        1.1.5
-Release:        6
+Release:        7
 Summary:        Universal vector graphics translator
 Group:          Graphics
 License:        LGPLv2+ and GPLv2+ and MIT
-URL:            https://sk1project.org/modules.php?name=Products&product=uniconvertor
+URL:            https://sk1.online/
 Source0:        http://uniconvertor.googlecode.com/files/%{name}-%{version}.tar.gz
 Patch0:         uniconvertor-underlinking.patch
 BuildRequires:  python2-devel
