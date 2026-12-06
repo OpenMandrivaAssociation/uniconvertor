@@ -21,7 +21,7 @@ It uses sK1 engine to convert one format to another.
 
 %prep
 %setup -q -n uniconvertor-%{version}
-%patch0 -p1 -b .underlink
+%patch 0 -p1 -b .underlink
 
 %build
 CFLAGS="%{optflags}" %{__python2} setup.py build
